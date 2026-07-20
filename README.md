@@ -1,20 +1,13 @@
-# borsa-verificata
-verifica  borsa
-DOCTYPE html>
+</html><img width="985" height="897" alt="IMG_1895" src="https://github.com/user-attachments/assets/87a5b2f1-1a2a-4f69-8204-211c26677a05" />
+
+<verify>
 <html>
 <head>
-  <meta charset="UTF-8">
-  <title>Verifica Borsa</title>
-  <style>
-    body { text-align: center; font-family: Arial; }
-    img { max-width: 300px; margin: 20px 0; }
-    h1 { color: #228B22; font-size: 2.5em; }
-  </style>
+<title>Pinko</title>
+<meta charset="UTF-8">
 </head>
-<body>
-  <img src="https://i.imgur.com/K6oEW.jpg" alt="Marchio Pinko">
-  <h1>✓ LA TUA BORSA È ORIGINALE</h1>
-  <p style="font-size:1.3em;">Pinko ha verificato la tua borsa</p>
-  <p style="font-size:1.5em; font-weight:bold;">GRAZIE PER LA PREFERENZA</p>
+<body style="text-align:center; margin-top:120px; font-family:Arial">
+<h1 style="color:green; font-size:48px;">✓ LA TUA BORSA È ORIGINALE</h1>
+<p style="font-size:22px;">Pinko ha verificato la tua borsa</p>
+<p style="font-size:22px;">GRAZIE PER LA PREFERENZA</p>
 </body>
-</html>
